@@ -9,7 +9,19 @@
     "geom:bbox":"-61.06326,13.90466,-61.06326,13.90466",
     "geom:latitude":13.90466,
     "geom:longitude":-61.06326,
+    "gn:admin1_code":"12",
+    "gn:asciiname":"Canaries",
+    "gn:country_code":"LC",
+    "gn:dem":123,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":11351387,
+    "gn:latitude":13.90466,
+    "gn:longitude":-61.06326,
+    "gn:modification_date":"2021-01-21",
+    "gn:name":"Canaries",
     "gn:population":1862,
+    "gn:timezone":"America/St_Lucia",
     "iso:country":"LC",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"GeoNames division 11351387 (Canaries): a level 1 division.",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/11351387"
+        },
+        {
+            "citation":"GeoNames row 11351387: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/11351387"
         }
     ],
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895094849,
-    "wof:lastmodified":1795802310,
+    "wof:lastmodified":1795932829,
     "wof:name":"Canaries",
     "wof:parent_id":85632369,
     "wof:placetype":"region",
