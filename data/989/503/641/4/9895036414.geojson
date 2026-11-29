@@ -9,6 +9,18 @@
     "geom:bbox":"-61.04697,13.80778,-61.04697,13.80778",
     "geom:latitude":13.80778,
     "geom:longitude":-61.04697,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Esperance",
+    "gn:country_code":"LC",
+    "gn:dem":268,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11955843,
+    "gn:latitude":13.80778,
+    "gn:longitude":-61.04697,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"Esp\u00e9rance",
+    "gn:timezone":"America/St_Lucia",
     "iso:country":"LC",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85673711 (Soufri\u00e8re), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11955843: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11955843"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895036414,
-    "wof:lastmodified":1795735091,
+    "wof:lastmodified":1795932829,
     "wof:name":"Esp\u00e9rance",
     "wof:parent_id":85673711,
     "wof:placetype":"locality",

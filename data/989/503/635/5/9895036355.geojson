@@ -9,6 +9,18 @@
     "geom:bbox":"-60.93882,14.05322,-60.93882,14.05322",
     "geom:latitude":14.05322,
     "geom:longitude":-60.93882,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"La Riviere Mitan",
+    "gn:country_code":"LC",
+    "gn:dem":50,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11954755,
+    "gn:latitude":14.05322,
+    "gn:longitude":-60.93882,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"La Rivi\u00e8re Mitan",
+    "gn:timezone":"America/St_Lucia",
     "iso:country":"LC",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85673695 (Gros Islet), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11954755: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11954755"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895036355,
-    "wof:lastmodified":1795735091,
+    "wof:lastmodified":1795932829,
     "wof:name":"La Rivi\u00e8re Mitan",
     "wof:parent_id":85673695,
     "wof:placetype":"locality",

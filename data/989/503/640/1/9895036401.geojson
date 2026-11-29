@@ -9,6 +9,18 @@
     "geom:bbox":"-61.04731,13.84866,-61.04731,13.84866",
     "geom:latitude":13.84866,
     "geom:longitude":-61.04731,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Saphire",
+    "gn:country_code":"LC",
+    "gn:dem":113,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11955811,
+    "gn:latitude":13.84866,
+    "gn:longitude":-61.04731,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"Saphire",
+    "gn:timezone":"America/St_Lucia",
     "iso:country":"LC",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85673711 (Soufri\u00e8re), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11955811: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11955811"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895036401,
-    "wof:lastmodified":1795735091,
+    "wof:lastmodified":1795932829,
     "wof:name":"Saphire",
     "wof:parent_id":85673711,
     "wof:placetype":"locality",

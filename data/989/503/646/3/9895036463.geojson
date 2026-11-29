@@ -9,6 +9,18 @@
     "geom:bbox":"-60.93464,14.02776,-60.93464,14.02776",
     "geom:latitude":14.02776,
     "geom:longitude":-60.93464,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Plateau",
+    "gn:country_code":"LC",
+    "gn:dem":385,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11956192,
+    "gn:latitude":14.02776,
+    "gn:longitude":-60.93464,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"Plateau",
+    "gn:timezone":"America/St_Lucia",
     "iso:country":"LC",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85673695 (Gros Islet), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11956192: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11956192"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895036463,
-    "wof:lastmodified":1795735091,
+    "wof:lastmodified":1795932829,
     "wof:name":"Plateau",
     "wof:parent_id":85673695,
     "wof:placetype":"locality",

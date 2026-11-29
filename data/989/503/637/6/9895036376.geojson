@@ -9,6 +9,18 @@
     "geom:bbox":"-60.9701,13.99561,-60.9701,13.99561",
     "geom:latitude":13.99561,
     "geom:longitude":-60.9701,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Ti Rocher",
+    "gn:country_code":"LC",
+    "gn:dem":218,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11954833,
+    "gn:latitude":13.99561,
+    "gn:longitude":-60.9701,
+    "gn:modification_date":"2024-03-12",
+    "gn:name":"Ti Rocher",
+    "gn:timezone":"America/St_Lucia",
     "iso:country":"LC",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85673679 (Castries), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11954833: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11954833"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895036376,
-    "wof:lastmodified":1795735091,
+    "wof:lastmodified":1795932829,
     "wof:name":"Ti Rocher",
     "wof:parent_id":85673679,
     "wof:placetype":"locality",

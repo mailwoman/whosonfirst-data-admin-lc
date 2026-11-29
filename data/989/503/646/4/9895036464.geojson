@@ -9,6 +9,19 @@
     "geom:bbox":"-60.92017,14.01193,-60.92017,14.01193",
     "geom:latitude":14.01193,
     "geom:longitude":-60.92017,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"120060000",
+    "gn:asciiname":"Boguis",
+    "gn:country_code":"LC",
+    "gn:dem":74,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13443286,
+    "gn:latitude":14.01193,
+    "gn:longitude":-60.92017,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Boguis",
+    "gn:timezone":"America/St_Lucia",
     "iso:country":"LC",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85673687 (Dauphin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13443286: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13443286"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895036464,
-    "wof:lastmodified":1795735091,
+    "wof:lastmodified":1795932829,
     "wof:name":"Boguis",
     "wof:parent_id":85673687,
     "wof:placetype":"locality",

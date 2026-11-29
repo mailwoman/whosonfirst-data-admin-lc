@@ -9,6 +9,18 @@
     "geom:bbox":"-60.94638,14.00879,-60.94638,14.00879",
     "geom:latitude":14.00879,
     "geom:longitude":-60.94638,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Christopher",
+    "gn:country_code":"LC",
+    "gn:dem":135,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11954782,
+    "gn:latitude":14.00879,
+    "gn:longitude":-60.94638,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"Christopher",
+    "gn:timezone":"America/St_Lucia",
     "iso:country":"LC",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85673679 (Castries), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11954782: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11954782"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895036366,
-    "wof:lastmodified":1795735091,
+    "wof:lastmodified":1795932829,
     "wof:name":"Christopher",
     "wof:parent_id":85673679,
     "wof:placetype":"locality",

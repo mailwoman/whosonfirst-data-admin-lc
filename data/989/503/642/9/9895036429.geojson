@@ -9,6 +9,18 @@
     "geom:bbox":"-60.97585,13.77812,-60.97585,13.77812",
     "geom:latitude":13.77812,
     "geom:longitude":-60.97585,
+    "gn:admin1_code":"10",
+    "gn:asciiname":"Morne Vert",
+    "gn:country_code":"LC",
+    "gn:dem":151,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11955879,
+    "gn:latitude":13.77812,
+    "gn:longitude":-60.97585,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"Morne Vert",
+    "gn:timezone":"America/St_Lucia",
     "iso:country":"LC",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85673699 (Laborie), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11955879: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11955879"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895036429,
-    "wof:lastmodified":1795735091,
+    "wof:lastmodified":1795932829,
     "wof:name":"Morne Vert",
     "wof:parent_id":85673699,
     "wof:placetype":"locality",

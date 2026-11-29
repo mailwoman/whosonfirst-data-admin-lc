@@ -9,6 +9,18 @@
     "geom:bbox":"-61.00745,13.79231,-61.00745,13.79231",
     "geom:latitude":13.79231,
     "geom:longitude":-61.00745,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Giraud",
+    "gn:country_code":"LC",
+    "gn:dem":203,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11955898,
+    "gn:latitude":13.79231,
+    "gn:longitude":-61.00745,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"Giraud",
+    "gn:timezone":"America/St_Lucia",
     "iso:country":"LC",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85673683 (Choiseul), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11955898: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11955898"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895036437,
-    "wof:lastmodified":1795735091,
+    "wof:lastmodified":1795932829,
     "wof:name":"Giraud",
     "wof:parent_id":85673683,
     "wof:placetype":"locality",
