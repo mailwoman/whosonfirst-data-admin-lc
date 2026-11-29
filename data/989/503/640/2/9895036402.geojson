@@ -9,6 +9,18 @@
     "geom:bbox":"-61.05604,13.83913,-61.05604,13.83913",
     "geom:latitude":13.83913,
     "geom:longitude":-61.05604,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Plat Pays",
+    "gn:country_code":"LC",
+    "gn:dem":294,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11955815,
+    "gn:latitude":13.83913,
+    "gn:longitude":-61.05604,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"Plat Pays",
+    "gn:timezone":"America/St_Lucia",
     "iso:country":"LC",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85673711 (Soufri\u00e8re), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11955815: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11955815"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895036402,
-    "wof:lastmodified":1795735091,
+    "wof:lastmodified":1795932829,
     "wof:name":"Plat Pays",
     "wof:parent_id":85673711,
     "wof:placetype":"locality",

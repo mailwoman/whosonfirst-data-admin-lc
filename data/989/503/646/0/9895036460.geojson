@@ -9,7 +9,19 @@
     "geom:bbox":"-60.9078,13.94583,-60.9078,13.94583",
     "geom:latitude":13.94583,
     "geom:longitude":-60.9078,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Au Leon",
+    "gn:country_code":"LC",
+    "gn:dem":96,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11955981,
+    "gn:latitude":13.94583,
+    "gn:longitude":-60.9078,
+    "gn:modification_date":"2024-12-10",
+    "gn:name":"Au Leon",
     "gn:population":1393,
+    "gn:timezone":"America/St_Lucia",
     "iso:country":"LC",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85673689 (Dennery), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11955981: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11955981"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895036460,
-    "wof:lastmodified":1795735091,
+    "wof:lastmodified":1795932829,
     "wof:name":"Au Leon",
     "wof:parent_id":85673689,
     "wof:placetype":"locality",

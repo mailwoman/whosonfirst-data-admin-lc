@@ -9,6 +9,18 @@
     "geom:bbox":"-61.00591,13.8078,-61.00591,13.8078",
     "geom:latitude":13.8078,
     "geom:longitude":-61.00591,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Daban",
+    "gn:country_code":"LC",
+    "gn:dem":329,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11955894,
+    "gn:latitude":13.8078,
+    "gn:longitude":-61.00591,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"Daban",
+    "gn:timezone":"America/St_Lucia",
     "iso:country":"LC",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85673683 (Choiseul), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11955894: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11955894"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895036435,
-    "wof:lastmodified":1795735091,
+    "wof:lastmodified":1795932829,
     "wof:name":"Daban",
     "wof:parent_id":85673683,
     "wof:placetype":"locality",

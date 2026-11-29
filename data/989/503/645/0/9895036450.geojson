@@ -9,6 +9,18 @@
     "geom:bbox":"-60.93923,13.8364,-60.93923,13.8364",
     "geom:latitude":13.8364,
     "geom:longitude":-60.93923,
+    "gn:admin1_code":"08",
+    "gn:asciiname":"Galba",
+    "gn:country_code":"LC",
+    "gn:dem":194,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11955927,
+    "gn:latitude":13.8364,
+    "gn:longitude":-60.93923,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"Galba",
+    "gn:timezone":"America/St_Lucia",
     "iso:country":"LC",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85673703 (Micoud), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11955927: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11955927"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895036450,
-    "wof:lastmodified":1795735091,
+    "wof:lastmodified":1795932829,
     "wof:name":"Galba",
     "wof:parent_id":85673703,
     "wof:placetype":"locality",

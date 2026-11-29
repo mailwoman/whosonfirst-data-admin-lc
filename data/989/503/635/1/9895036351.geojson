@@ -9,7 +9,19 @@
     "geom:bbox":"-60.94423,14.0754,-60.94423,14.0754",
     "geom:latitude":14.0754,
     "geom:longitude":-60.94423,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Beausejour",
+    "gn:country_code":"LC",
+    "gn:dem":39,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11954745,
+    "gn:latitude":14.0754,
+    "gn:longitude":-60.94423,
+    "gn:modification_date":"2024-12-10",
+    "gn:name":"Beaus\u00e9jour",
     "gn:population":1685,
+    "gn:timezone":"America/St_Lucia",
     "iso:country":"LC",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85673695 (Gros Islet), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11954745: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11954745"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895036351,
-    "wof:lastmodified":1795735091,
+    "wof:lastmodified":1795932829,
     "wof:name":"Beaus\u00e9jour",
     "wof:parent_id":85673695,
     "wof:placetype":"locality",

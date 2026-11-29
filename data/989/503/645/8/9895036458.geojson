@@ -9,6 +9,18 @@
     "geom:bbox":"-60.91097,13.87418,-60.91097,13.87418",
     "geom:latitude":13.87418,
     "geom:longitude":-60.91097,
+    "gn:admin1_code":"08",
+    "gn:asciiname":"Mine",
+    "gn:country_code":"LC",
+    "gn:dem":161,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11955958,
+    "gn:latitude":13.87418,
+    "gn:longitude":-60.91097,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"Min\u00e9",
+    "gn:timezone":"America/St_Lucia",
     "iso:country":"LC",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85673707 (Praslin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11955958: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11955958"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895036458,
-    "wof:lastmodified":1795735091,
+    "wof:lastmodified":1795932829,
     "wof:name":"Min\u00e9",
     "wof:parent_id":85673707,
     "wof:placetype":"locality",

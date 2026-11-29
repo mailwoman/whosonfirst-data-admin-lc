@@ -9,6 +9,18 @@
     "geom:bbox":"-61.04097,13.82805,-61.04097,13.82805",
     "geom:latitude":13.82805,
     "geom:longitude":-61.04097,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Belfond",
+    "gn:country_code":"LC",
+    "gn:dem":484,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11955831,
+    "gn:latitude":13.82805,
+    "gn:longitude":-61.04097,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"Belfond",
+    "gn:timezone":"America/St_Lucia",
     "iso:country":"LC",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85673711 (Soufri\u00e8re), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11955831: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11955831"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895036408,
-    "wof:lastmodified":1795735091,
+    "wof:lastmodified":1795932829,
     "wof:name":"Belfond",
     "wof:parent_id":85673711,
     "wof:placetype":"locality",

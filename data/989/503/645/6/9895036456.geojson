@@ -9,6 +9,18 @@
     "geom:bbox":"-60.91063,13.85459,-60.91063,13.85459",
     "geom:latitude":13.85459,
     "geom:longitude":-60.91063,
+    "gn:admin1_code":"08",
+    "gn:asciiname":"Lombard",
+    "gn:country_code":"LC",
+    "gn:dem":153,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11955941,
+    "gn:latitude":13.85459,
+    "gn:longitude":-60.91063,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"Lombard",
+    "gn:timezone":"America/St_Lucia",
     "iso:country":"LC",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85673707 (Praslin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11955941: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11955941"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895036456,
-    "wof:lastmodified":1795735091,
+    "wof:lastmodified":1795932829,
     "wof:name":"Lombard",
     "wof:parent_id":85673707,
     "wof:placetype":"locality",

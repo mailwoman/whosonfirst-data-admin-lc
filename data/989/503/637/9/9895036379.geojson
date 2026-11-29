@@ -9,6 +9,18 @@
     "geom:bbox":"-60.90823,13.9398,-60.90823,13.9398",
     "geom:latitude":13.9398,
     "geom:longitude":-60.90823,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"La Pelle",
+    "gn:country_code":"LC",
+    "gn:dem":17,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11954846,
+    "gn:latitude":13.9398,
+    "gn:longitude":-60.90823,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"La Pelle",
+    "gn:timezone":"America/St_Lucia",
     "iso:country":"LC",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85673689 (Dennery), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11954846: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11954846"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895036379,
-    "wof:lastmodified":1795735091,
+    "wof:lastmodified":1795932829,
     "wof:name":"La Pelle",
     "wof:parent_id":85673689,
     "wof:placetype":"locality",

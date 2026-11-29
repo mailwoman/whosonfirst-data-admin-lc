@@ -9,6 +9,18 @@
     "geom:bbox":"-61.00312,13.94434,-61.00312,13.94434",
     "geom:latitude":13.94434,
     "geom:longitude":-61.00312,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Morne Ciseaux",
+    "gn:country_code":"LC",
+    "gn:dem":138,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11955744,
+    "gn:latitude":13.94434,
+    "gn:longitude":-61.00312,
+    "gn:modification_date":"2018-12-07",
+    "gn:name":"Morne Ciseaux",
+    "gn:timezone":"America/St_Lucia",
     "iso:country":"LC",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85673675 (Anse-la-Raye), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11955744: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11955744"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895036388,
-    "wof:lastmodified":1795735091,
+    "wof:lastmodified":1795932829,
     "wof:name":"Morne Ciseaux",
     "wof:parent_id":85673675,
     "wof:placetype":"locality",

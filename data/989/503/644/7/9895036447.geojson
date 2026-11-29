@@ -9,6 +9,18 @@
     "geom:bbox":"-60.92186,13.82864,-60.92186,13.82864",
     "geom:latitude":13.82864,
     "geom:longitude":-60.92186,
+    "gn:admin1_code":"08",
+    "gn:asciiname":"La Tille",
+    "gn:country_code":"LC",
+    "gn:dem":86,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11955923,
+    "gn:latitude":13.82864,
+    "gn:longitude":-60.92186,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"La Tille",
+    "gn:timezone":"America/St_Lucia",
     "iso:country":"LC",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85673703 (Micoud), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11955923: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11955923"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895036447,
-    "wof:lastmodified":1795735091,
+    "wof:lastmodified":1795932829,
     "wof:name":"La Tille",
     "wof:parent_id":85673703,
     "wof:placetype":"locality",

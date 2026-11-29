@@ -9,6 +9,18 @@
     "geom:bbox":"-61.02305,13.81793,-61.02305,13.81793",
     "geom:latitude":13.81793,
     "geom:longitude":-61.02305,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Mailly Motete",
+    "gn:country_code":"LC",
+    "gn:dem":477,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11955870,
+    "gn:latitude":13.81793,
+    "gn:longitude":-61.02305,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"Mailly Mot\u00eate",
+    "gn:timezone":"America/St_Lucia",
     "iso:country":"LC",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85673683 (Choiseul), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11955870: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11955870"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895036427,
-    "wof:lastmodified":1795735091,
+    "wof:lastmodified":1795932829,
     "wof:name":"Mailly Mot\u00eate",
     "wof:parent_id":85673683,
     "wof:placetype":"locality",

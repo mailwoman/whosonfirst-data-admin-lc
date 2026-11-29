@@ -9,6 +9,18 @@
     "geom:bbox":"-60.95635,13.82329,-60.95635,13.82329",
     "geom:latitude":13.82329,
     "geom:longitude":-60.95635,
+    "gn:admin1_code":"08",
+    "gn:asciiname":"Calypso",
+    "gn:country_code":"LC",
+    "gn:dem":244,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11955916,
+    "gn:latitude":13.82329,
+    "gn:longitude":-60.95635,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"Calypso",
+    "gn:timezone":"America/St_Lucia",
     "iso:country":"LC",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85673703 (Micoud), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11955916: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11955916"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895036446,
-    "wof:lastmodified":1795735091,
+    "wof:lastmodified":1795932829,
     "wof:name":"Calypso",
     "wof:parent_id":85673703,
     "wof:placetype":"locality",
